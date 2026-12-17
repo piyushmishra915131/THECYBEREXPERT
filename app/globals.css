@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --bg: #05070d;
-  --panel: #0a1120;
-  --panel2: #101b2d;
-  --cyan: #35dcff;
-  --blue: #477dff;
-  --danger: #ff3b5f;
-  --text: #f3f7ff;
-  --muted: #9daac0;
-  --line: rgba(53, 220, 255, .18);
+  --bg: #060816;
+  --panel: #101735;
+  --panel2: #171d43;
+  --cyan: #62f5ff;
+  --blue: #7189ff;
+  --danger: #aa8cff;
+  --text: #f7f8ff;
+  --muted: #adb5d3;
+  --line: rgba(98, 245, 255, .19);
 }
 
 * { box-sizing: border-box; }
@@ -17,10 +17,11 @@ html { scroll-behavior: smooth; scroll-padding-top: 90px; }
 body {
   margin: 0;
   background:
-    radial-gradient(circle at 14% 28%, rgba(255, 59, 95, .1), transparent 26rem),
-    radial-gradient(circle at 82% 10%, rgba(71, 125, 255, .1), transparent 28rem),
-    linear-gradient(rgba(53, 220, 255, .025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(53, 220, 255, .025) 1px, transparent 1px),
+    radial-gradient(circle at 12% 20%, rgba(170, 140, 255, .12), transparent 28rem),
+    radial-gradient(circle at 82% 8%, rgba(113, 137, 255, .16), transparent 30rem),
+    radial-gradient(circle at 58% 55%, rgba(98, 245, 255, .055), transparent 34rem),
+    linear-gradient(rgba(98, 245, 255, .026) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(98, 245, 255, .026) 1px, transparent 1px),
     var(--bg);
   background-size: auto, auto, 44px 44px, 44px 44px, auto;
   color: var(--text);
@@ -413,6 +414,95 @@ nav a:hover, .site-footer a:hover { color: var(--cyan); text-shadow: 0 0 12px rg
 .site-footer { min-height: 100px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .site-footer p { font: 10px 'DM Mono', monospace; color: var(--cyan); letter-spacing: 1px; }
 .site-footer>small { font-size: 10px; color: #71867f; }
+
+/* Premium cyber palette: bright cyan, violet, and magenta accents. */
+.site-header {
+  border-bottom-color: rgba(98, 245, 255, .2);
+  background: rgba(7, 9, 28, .88);
+  box-shadow: 0 10px 35px rgba(2, 4, 18, .26);
+}
+.brand-mark {
+  border-color: var(--cyan);
+  background: radial-gradient(circle, rgba(98, 245, 255, .14), transparent 68%);
+  filter: drop-shadow(0 0 9px rgba(98, 245, 255, .7)) drop-shadow(0 0 18px rgba(255, 102, 179, .28));
+}
+.header-cta {
+  border-color: rgba(170, 140, 255, .72);
+  color: #dfd4ff;
+  background: linear-gradient(135deg, rgba(170, 140, 255, .09), rgba(113, 137, 255, .1));
+}
+.hero h1 em {
+  background: linear-gradient(100deg, var(--cyan) 4%, #ffffff 44%, #9daaff 72%, #bdadff 96%);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 18px rgba(98, 245, 255, .2));
+}
+.hero-system-tag {
+  border-color: rgba(170, 140, 255, .34);
+  background: linear-gradient(100deg, rgba(30, 24, 70, .88), rgba(12, 19, 55, .88));
+  box-shadow: 0 10px 24px rgba(7, 9, 28, .22);
+}
+.button-primary {
+  background: linear-gradient(105deg, #62f5ff 0%, #7189ff 58%, #aa8cff 100%);
+  color: #090b20;
+  box-shadow: 0 10px 28px rgba(113, 137, 255, .24), 0 0 24px rgba(98, 245, 255, .12);
+}
+.button-primary:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 34px rgba(113, 137, 255, .34), 0 0 30px rgba(98, 245, 255, .16);
+}
+.portrait-glow {
+  background: radial-gradient(circle, rgba(98, 245, 255, .34), rgba(113, 137, 255, .18) 44%, rgba(170, 140, 255, .12) 58%, transparent 74%);
+}
+.portrait-frame {
+  border-color: rgba(98, 245, 255, .82);
+  box-shadow: 0 0 30px rgba(98, 245, 255, .22), 0 0 70px rgba(120, 140, 255, .16), 0 0 90px rgba(255, 102, 179, .12), inset 0 0 40px rgba(98, 245, 255, .09);
+  background:
+    linear-gradient(rgba(98, 245, 255, .07) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(98, 245, 255, .07) 1px, transparent 1px),
+    radial-gradient(circle at 50% 55%, #171d43 0, #0b1028 65%, #040714 100%);
+  background-size: 28px 28px, 28px 28px, auto;
+}
+.floating-chip {
+  border-color: rgba(98, 245, 255, .28);
+  background: rgba(10, 14, 40, .92);
+  box-shadow: 0 12px 32px rgba(2, 4, 18, .38), 0 0 18px rgba(98, 245, 255, .06);
+}
+.glass-card, .skill-category, .training-card, .project-card, .training-cta {
+  background: linear-gradient(145deg, rgba(18, 24, 62, .96), rgba(8, 12, 36, .96));
+  border-color: rgba(98, 245, 255, .16);
+  box-shadow: inset 0 1px rgba(255, 255, 255, .025);
+}
+.glass-card:hover, .training-card:hover {
+  border-color: rgba(98, 245, 255, .48);
+  box-shadow: 0 18px 44px rgba(2, 4, 18, .38), 0 0 28px rgba(113, 137, 255, .12), 0 0 20px rgba(170, 140, 255, .07);
+}
+.skill-card {
+  background: linear-gradient(145deg, #131941, #090e2b);
+  border-color: rgba(98, 245, 255, .14);
+}
+.skill-card:hover, .project-card:hover {
+  border-color: rgba(170, 140, 255, .72);
+  box-shadow: 0 14px 34px rgba(2, 4, 18, .38), 0 0 24px rgba(170, 140, 255, .12), 0 0 18px rgba(98, 245, 255, .09);
+}
+.skill-icon {
+  border-color: rgba(98, 245, 255, .48);
+  background: linear-gradient(145deg, rgba(98, 245, 255, .1), rgba(120, 140, 255, .06));
+  box-shadow: 0 0 16px rgba(98, 245, 255, .08);
+}
+.contact-section {
+  border-block-color: rgba(170, 140, 255, .22);
+  background: radial-gradient(ellipse at 14% 50%, rgba(98, 245, 255, .11), transparent 55%), radial-gradient(ellipse at 88% 40%, rgba(170, 140, 255, .13), transparent 45%), radial-gradient(ellipse at 62% 20%, rgba(113, 137, 255, .12), transparent 50%), #090d24;
+}
+.social-icon-link {
+  background: rgba(14, 19, 54, .82);
+  border-color: rgba(98, 245, 255, .16);
+}
+.social-icon-link:hover {
+  color: var(--danger);
+  border-color: var(--danger);
+  box-shadow: 0 10px 24px rgba(170, 140, 255, .18), 0 0 18px rgba(98, 245, 255, .08);
+}
 
 ::selection { color: #04100d; background: var(--cyan); }
 :focus-visible { outline: 2px solid var(--danger); outline-offset: 4px; }

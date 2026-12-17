@@ -26,6 +26,13 @@ npm run build
 npm start
 ```
 
+## Search engine setup
+
+Set `NEXT_PUBLIC_SITE_URL` to the exact public HTTPS domain (for example,
+`https://thecyberexpert.com`) in `.env.local` and in the production hosting
+environment. This enables the canonical URL, `robots.txt`, `sitemap.xml`,
+Open Graph metadata, and JSON-LD profile data.
+
 ## Paid project access setup
 
 Paid listings use Razorpay (INR), Neon Postgres, and GitHub collaborator invitations. Before enabling sales:
