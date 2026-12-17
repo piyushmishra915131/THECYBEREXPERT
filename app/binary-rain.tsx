@@ -1,7 +1,7 @@
 export default function BinaryRain() {
   return (
     <div className="binary-rain" aria-hidden="true">
-      {Array.from({ length: 16 }, (_, column) => (
+      {Array.from({ length: 24 }, (_, column) => (
         <span
           className="binary-column"
           key={column}

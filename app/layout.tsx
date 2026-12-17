@@ -1,10 +1,15 @@
 
 import type { Metadata } from "next";
+import type { ReactNode } from "react";
 import "./globals.css";
 
+// Website URL
 const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://thecyberexpert.vercel.app"
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  "https://thecyberexpert.vercel.app"
 ).replace(/\/$/, "");
+
+const profileImage = `${siteUrl}/piyush-profile-new.png`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
@@ -17,6 +22,8 @@ export const metadata: Metadata = {
   description:
     "Piyush Mishra is a Full Stack Developer, cybersecurity enthusiast, and data recovery specialist in Varanasi, India. Explore projects, skills, education, and training.",
 
+  applicationName: "THE CYBER EXPERT",
+
   keywords: [
     "Piyush Mishra",
     "THE CYBER EXPERT",
@@ -25,13 +32,33 @@ export const metadata: Metadata = {
     "Web Developer Varanasi",
     "Cybersecurity Enthusiast",
     "Data Recovery",
-    "Piyush Mishra portfolio",
+    "Piyush Mishra Portfolio",
   ],
 
   authors: [{ name: "Piyush Mishra", url: siteUrl }],
   creator: "Piyush Mishra",
   publisher: "Piyush Mishra",
   category: "Technology",
+
+  icons: {
+    icon: [
+      {
+        url: "/piyush-profile-favicon.svg",
+        type: "image/svg+xml",
+      },
+      {
+        url: "/piyush-profile-new.png",
+        type: "image/png",
+        sizes: "512x512",
+      },
+    ],
+    apple: [
+      {
+        url: "/piyush-profile-new.png",
+        type: "image/png",
+      },
+    ],
+  },
 
   verification: {
     google: "eyup_QDLtjabG3SAIiAmz17gvW5aFxOABdroh4JoI80",
@@ -51,7 +78,7 @@ export const metadata: Metadata = {
       "Full Stack Developer, cybersecurity enthusiast, and data recovery specialist based in Varanasi, India.",
     images: [
       {
-        url: "/piyush-profile-new.png",
+        url: profileImage,
         width: 1200,
         height: 630,
         alt: "Piyush Mishra - The Cyber Expert",
@@ -61,10 +88,10 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Piyush Mishra | THE CYBER EXPERT",
+    title: "THE CYBER EXPERT | Piyush Mishra",
     description:
       "Full Stack Developer, cybersecurity enthusiast, and data recovery specialist.",
-    images: ["/piyush-profile-new.png"],
+    images: [profileImage],
   },
 
   robots: {
@@ -82,7 +109,9 @@ export const metadata: Metadata = {
 
 export default function RootLayout({
   children,
-}: Readonly<{ children: React.ReactNode }>) {
+}: Readonly<{
+  children: ReactNode;
+}>) {
   const structuredData = {
     "@context": "https://schema.org",
     "@graph": [
@@ -90,9 +119,9 @@ export default function RootLayout({
         "@type": "Person",
         "@id": `${siteUrl}/#person`,
         name: "Piyush Mishra",
-        alternateName: "The Cyber Expert",
+        alternateName: "THE CYBER EXPERT",
         url: siteUrl,
-        image: `${siteUrl}/piyush-profile-new.png`,
+        image: profileImage,
         jobTitle: "Full Stack Developer",
         description:
           "Full Stack Developer, cybersecurity enthusiast, and data recovery specialist.",
@@ -138,12 +167,15 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
-            __html: JSON.stringify(structuredData),
+            __html: JSON.stringify(structuredData).replace(
+              /</g,
+              "\\u003c"
+            ),
           }}
         />
       </head>

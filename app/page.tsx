@@ -155,7 +155,6 @@ export default function Home() {
             <div className="portrait-glow" />
             <div className="portrait-frame">
               <Image className="portrait-single-image" src="/piyush-profile-new.png" alt="Piyush Mishra" fill sizes="(max-width: 680px) 310px, 390px" />
-              <Image className="portrait-dragon-image" src="/cyber-dragon.jpg" alt="" aria-hidden="true" fill sizes="(max-width: 680px) 310px, 390px" />
             </div>
             <div className="orbit orbit-one" />
             <div className="orbit orbit-two" />
